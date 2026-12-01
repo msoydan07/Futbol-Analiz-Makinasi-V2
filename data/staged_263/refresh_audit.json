@@ -4,69 +4,69 @@
   "base_sha256": "35c5e7b4e0fad45c592fd51cf094616f2ff60330ce52bcf21cd595968169f5a1",
   "base_rows": 4413,
   "source_season": "2026-2027",
-  "as_of_exclusive": "2026-11-24",
+  "as_of_exclusive": "2026-12-01",
   "leagues_provided": 10,
   "leagues_expected": 10,
   "source_completeness": "TEN_LEAGUES",
-  "appended": 291,
-  "total_rows": 4704,
+  "appended": 399,
+  "total_rows": 4812,
   "source_file_audit": {
     "ENG1": {
-      "new_completed": 30,
+      "new_completed": 40,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "ENG2": {
-      "new_completed": 48,
+      "new_completed": 72,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "GER1": {
-      "new_completed": 27,
+      "new_completed": 36,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "ESP1": {
-      "new_completed": 30,
+      "new_completed": 40,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "ITA1": {
-      "new_completed": 30,
+      "new_completed": 40,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "FRA1": {
-      "new_completed": 27,
+      "new_completed": 36,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "NED1": {
-      "new_completed": 27,
+      "new_completed": 36,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "TUR1": {
-      "new_completed": 27,
+      "new_completed": 36,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "POR1": {
-      "new_completed": 17,
+      "new_completed": 26,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     },
     "BEL1": {
-      "new_completed": 28,
+      "new_completed": 37,
       "source": "EXISTING_GITHUB_WEEKLY_PIPELINE_REGENERATED_CSV",
       "provider_fetch_independently_verified": false
     }
   },
   "pipeline_audit_rechecked": true,
-  "regenerated_input_sha256": "23342572344ae35f73e95f510f48035ced37f2b4f4f937b9bacb324eadff7d3b",
+  "regenerated_input_sha256": "3d0f68cc7916344c5f444ab63715c99d621855a8392dec4f9a1b80069fc7c21f",
   "independent_source_verification": false,
   "retrospective_model_acceptance_transferred": false,
   "probability_recommendations_authorized": false,
   "main_or_production_modified": false,
-  "extended_history_sha256": "fa476616660ebe75387ef81d1703c5423fbd80bebf97681cf5d895572eb3e6a4"
+  "extended_history_sha256": "fefed6098493ab5ec55a2ea067dd6aa48c86e284076f15d1ede431bc468b86c9"
 }
